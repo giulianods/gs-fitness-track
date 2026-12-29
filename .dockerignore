@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!tsconfig.json
+!vite.config.ts
+!index.html
+!requirements.txt
+!src/
+!src/**
+!public/
+!public/**
+!app/
+!app/*.py

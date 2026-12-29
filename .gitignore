@@ -1,0 +1,46 @@
+# Local configuration, credentials and Garmin sessions
+.env
+.env.*
+!.env.example
+.local/
+secrets/
+session/
+sessions/
+.garminconnect/
+.garth/
+*tokens.json
+*.pem
+*.key
+*.crt
+*.pfx
+
+# Local databases, backups and activity exports
+data/
+backups/
+*.db*
+*.sqlite*
+*.fit
+*.gpx
+*.tcx
+*.zip
+*.tar.gz
+
+# Dependencies, generated assets and test output
+node_modules/
+dist/
+.venv/
+.tools/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage/
+*.log
+*.tsbuildinfo
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
